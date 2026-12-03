@@ -16,7 +16,7 @@ spec:
 
 Elasticsearch provides REST APIs that are used by the UI components and can be called directly to configure and access Elasticsearch features.
 ## Documentation source and versions
-This documentation is derived from the `9.6` branch of the [elasticsearch-specification](https://github.com/elastic/elasticsearch-specification) repository. It is provided under license [Attribution-NonCommercial-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+This documentation is derived from the `9.5` branch of the [elasticsearch-specification](https://github.com/elastic/elasticsearch-specification) repository. It is provided under license [Attribution-NonCommercial-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 This documentation contains work-in-progress information for future Elastic Stack releases.
 
 - [Authentication](https://www.elastic.co/docs/api/elasticsearch/v9/authentication)
@@ -285,12 +285,9 @@ This documentation contains work-in-progress information for future Elastic Stac
 - [Get the inference region policy](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-get-region-policy): `GET` `/_inference/_region_policy`
 - [Create or update the inference region policy](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-put-region-policy): `PUT` `/_inference/_region_policy`
 - [Delete the inference region policy](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-delete-region-policy): `DELETE` `/_inference/_region_policy`
-- [Perform non-streaming chat completion inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-non-streaming-chat-completion): `POST` `/_inference/chat_completion/{inference_id}`
-- [Perform streaming chat completion inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-chat-completion-unified): `POST` `/_inference/chat_completion/{inference_id}/_stream`
+- [Perform chat completion inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-chat-completion-unified): `POST` `/_inference/chat_completion/{inference_id}/_stream`
 - [Perform completion inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-completion): `POST` `/_inference/completion/{inference_id}`
 - [Perform streaming completion inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-stream-completion): `POST` `/_inference/completion/{inference_id}/_stream`
-- [Perform decision inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-decision): `POST` `/_inference/decision/{inference_id}`
-- [Perform document extraction inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-document-extraction): `POST` `/_inference/document_extraction/{inference_id}`
 - [Perform dense embedding inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-embedding): `POST` `/_inference/embedding/{inference_id}`
 - [Perform reranking inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-rerank): `POST` `/_inference/rerank/{inference_id}`
 - [Perform sparse embedding inference on the service](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-inference-sparse-embedding): `POST` `/_inference/sparse_embedding/{inference_id}`
@@ -502,7 +499,6 @@ This documentation contains work-in-progress information for future Elastic Stac
 - [Count search results](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-count): `POST` (also `GET`) `/{index}/_count`, `POST` (also `GET`) `/_count`
 - [Explain a document match result](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-explain): `POST` (also `GET`) `/{index}/_explain/{id}`
 - [Get the field capabilities](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-field-caps): `POST` (also `GET`) `/{index}/_field_caps`, `POST` (also `GET`) `/_field_caps`
-- [Evaluate kNN search settings](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-knn-eval): `POST` (also `GET`) `/{index}/_knn_eval`
 - [Run multiple searches](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-msearch): `POST` (also `GET`) `/{index}/_msearch`, `POST` (also `GET`) `/_msearch`
 - [Run multiple templated searches](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-msearch-template): `POST` (also `GET`) `/{index}/_msearch/template`, `POST` (also `GET`) `/_msearch/template`
 - [Search a vector tile](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-search-mvt): `POST` (also `GET`) `/{index}/_mvt/{field}/{zoom}/{x}/{y}`
@@ -580,8 +576,6 @@ This documentation contains work-in-progress information for future Elastic Stac
 - [Create SAML service provider metadata](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-security-saml-service-provider-metadata): `GET` `/_security/saml/metadata/{realm_name}`
 - [Prepare SAML authentication](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-security-saml-prepare-authentication): `POST` `/_security/saml/prepare`
 - [Get service accounts](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-security-get-service-accounts): `GET` `/_security/service/{namespace}/{service}`, `GET` `/_security/service/{namespace}`, `GET` `/_security/service`
-- [Create user-managed service accounts](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-security-put-user-managed-service-account): `PUT` `/_security/service/{namespace}/{service}`
-- [Delete user-managed service accounts](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-security-delete-user-managed-service-account): `DELETE` `/_security/service/{namespace}/{service}`
 - [Get service account credentials](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-security-get-service-credentials): `GET` `/_security/service/{namespace}/{service}/credential`
 - [Create a service account token](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-security-create-service-token): `POST` (also `PUT`) `/_security/service/{namespace}/{service}/credential/token/{name}`, `POST` `/_security/service/{namespace}/{service}/credential/token`
 - [Delete service account tokens](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-security-delete-service-token): `DELETE` `/_security/service/{namespace}/{service}/credential/token/{name}`
