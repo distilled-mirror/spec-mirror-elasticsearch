@@ -150,8 +150,6 @@ This documentation contains work-in-progress information for future Elastic Stac
 ### [Document](https://www.elastic.co/docs/api/elasticsearch/v9/group/endpoint-document)
 
 - [Throttle a delete by query operation](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-delete-by-query-rethrottle): `POST` `/_delete_by_query/{task_id}/_rethrottle`
-- [Reindex documents](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-reindex): `POST` `/_reindex`
-- [Throttle a reindex operation](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-reindex-rethrottle): `POST` `/_reindex/{task_id}/_rethrottle`
 - [Throttle an update by query operation](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-update-by-query-rethrottle): `POST` `/_update_by_query/{task_id}/_rethrottle`
 - [Bulk index or delete documents](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-bulk): `POST` (also `PUT`) `/{index}/_bulk`, `POST` (also `PUT`) `/_bulk`
 - [Create a new document in the index](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-create): `POST` (also `PUT`) `/{index}/_create/{id}`
@@ -469,8 +467,10 @@ This documentation contains work-in-progress information for future Elastic Stac
 ### [Reindex](https://www.elastic.co/docs/api/elasticsearch/v9/group/endpoint-reindex)
 
 - [Get information about all currently running reindex tasks](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-list-reindex): `GET` `/_reindex`
+- [Reindex documents](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-reindex): `POST` `/_reindex`
 - [Get the status and progress of a specific reindex task](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-get-reindex): `GET` `/_reindex/{task_id}`
 - [Cancel an ongoing reindex task](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-cancel-reindex): `POST` `/_reindex/{task_id}/_cancel`
+- [Throttle a reindex operation](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-reindex-rethrottle): `POST` `/_reindex/{task_id}/_rethrottle`
 ### [Rollup](https://www.elastic.co/docs/api/elasticsearch/v9/group/endpoint-rollup)
 
 - [Get the rollup job capabilities](https://www.elastic.co/docs/api/elasticsearch/v9/operation/operation-rollup-get-rollup-caps): `GET` `/_rollup/data/{id}`, `GET` `/_rollup/data`
